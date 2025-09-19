@@ -11,6 +11,6 @@ def main():
         goodbyeString=goodbyeString[:-1]
         
 
-if __name__ == "__main__":
+if __name__ == "__main__": #the little tutorial was out of date, just needed the snippet for formating
     main()
 

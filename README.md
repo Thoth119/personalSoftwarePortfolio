@@ -1,6 +1,6 @@
 # Overview
 
-{Important!  Do not say in this section that this is college assignment.  Talk about what you are trying to accomplish as a software engineer to further your learning.}
+{In order to further my improvement as a developer, I'd really like to get into depth on program creation, efficiency and understanding. I would like to push my mathematical understanding further, and begin to highlight points where I can deepen my understanding in design, concept and programing fundamentals.}
 
 {It's a rather basic program to showcase some generic efficiency in python}
 
@@ -8,16 +8,15 @@
 
 {Provide a link to your YouTube demonstration.  It should be a one minute demo of the software running and a walkthrough of the code.}
 
-[Software Demo Video](http://youtube.link.goes.here)
+[Software Demo Video](https://youtu.be/ulaO3O6jfio)
 
 # Development Environment
 
-{Describe the tools that you used to develop the software}
-
-{Describe the programming language that you used}
+VS Code
+Git/Github
+Python
 
 # Useful Websites
 
-{Make a list of websites that you found helpful in this project}
-* [Web Site Name](http://url.link.goes.here)
-* [Web Site Name](http://url.link.goes.here)
+* [OBS(recording software)](https://obsproject.com/)
+* [Data Camp(remembering _'_name_'_ statement)](https://www.datacamp.com/tutorial/if-name-equals-main-python)
